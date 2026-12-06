@@ -917,7 +917,7 @@ class CompiledApp {
       vJ: x0 => x0.disabled,
       vK: x0 => ({ideal: x0}),
       vL: (x0,x1) => { x0.onload = x1 },
-      vM: (x0,x1,x2,x3) => globalThis.firebase_analytics.logEvent(x0,x1,x2,x3),
+      vM: (x0,x1) => globalThis.firebase_analytics.setAnalyticsCollectionEnabled(x0,x1),
       w: (l, r) => l === r,
       wB: o => o instanceof Uint8ClampedArray,
       wC: (x0,x1) => x0.createElement(x1),
@@ -938,7 +938,7 @@ class CompiledApp {
       wJ: (x0,x1) => { x0.min = x1 },
       wK: (x0,x1,x2) => ({width: x0,height: x1,deviceId: x2}),
       wL: (x0,x1) => { x0.src = x1 },
-      wM: (x0,x1) => globalThis.firebase_analytics.setAnalyticsCollectionEnabled(x0,x1),
+      wM: (x0,x1,x2,x3) => globalThis.firebase_analytics.logEvent(x0,x1,x2,x3),
       x: x0 => x0.random(),
       xB: o => {
         if (o === null || o === undefined) return 0;
